@@ -1,0 +1,27 @@
+[package]
+name = "fb-group-scraper"
+version = "0.1.0"
+edition = "2021"
+description = "Extract Facebook group members and export to Excel (.xlsx)"
+
+[dependencies]
+# Browser automation (Selenium WebDriver client)
+thirtyfour = "0.35"
+
+# Excel writing
+rust_xlsxwriter = "0.79"
+
+# Async runtime
+tokio = { version = "1", features = ["full"] }
+
+# CLI argument parsing
+clap = { version = "4", features = ["derive"] }
+
+# Secure password input
+rpassword = "7"
+
+# Progress indication
+indicatif = "0.17"
+
+# Error handling
+anyhow = "1"
